@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-25 01:02",
+  "updated": "2026-12-25 09:49",
   "dates": [
     {
       "date": "2026-12-25",
-      "generated": "2026-12-25 01:02",
+      "generated": "2026-12-25 09:49",
       "stats": {
-        "total": 336,
-        "critical": 53,
-        "high": 49,
-        "unique_cves": 12,
-        "ransomware": 145,
-        "trending": 100
+        "total": 308,
+        "critical": 58,
+        "high": 52,
+        "unique_cves": 9,
+        "ransomware": 134,
+        "trending": 109
       }
     },
     {
