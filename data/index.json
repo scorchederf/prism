@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-26 21:19",
+  "updated": "2026-12-27 03:57",
   "dates": [
+    {
+      "date": "2026-12-27",
+      "generated": "2026-12-27 03:57",
+      "stats": {
+        "total": 293,
+        "critical": 44,
+        "high": 37,
+        "unique_cves": 19,
+        "ransomware": 157,
+        "trending": 80
+      }
+    },
     {
       "date": "2026-12-26",
       "generated": "2026-12-26 21:19",
@@ -347,18 +359,6 @@
         "unique_cves": 6,
         "ransomware": 113,
         "trending": 76
-      }
-    },
-    {
-      "date": "2026-11-27",
-      "generated": "2026-11-27 16:01",
-      "stats": {
-        "total": 329,
-        "critical": 56,
-        "high": 70,
-        "unique_cves": 16,
-        "ransomware": 126,
-        "trending": 124
       }
     }
   ]
